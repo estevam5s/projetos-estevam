@@ -1,0 +1,4 @@
+import { Efeitos } from '@/components/efeitos'
+import { Logo } from '@/components/logo'
+export const metadata = { title: 'Página não encontrada' }
+export default function Nada() { return <><Efeitos /><header className="topo"><div className="topo-dentro"><a className="logo" href="/"><Logo /></a></div></header><main id="conteudo"><section className="capa" style={{ minHeight: '80vh' }}><div className="brilho" style={{ right: '10%', top: 80, width: 420, height: 380, background: 'linear-gradient(200deg,#a0332d,#5b5a2a)' }} /><div className="caixa" style={{ position: 'relative' }}><h1>404 <span>nada aqui</span></h1><p style={{ marginBottom: 40 }}>O endereço mudou ou foi digitado errado. A lista de sistemas continua no lugar.</p><a className="bt" href="/sistemas">Ver os sistemas</a></div></section></main></> }

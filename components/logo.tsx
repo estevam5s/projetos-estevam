@@ -1,0 +1,2 @@
+export const Marca = () => <svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#effb53"><rect x="3" y="21" width="15" height="16" rx="4" /><rect x="3" y="3" width="15" height="14" rx="4" /><rect x="22" y="21" width="15" height="16" rx="4" /><path d="M30 2.500c.8 4.400 3 6.600 7.400 7.400-4.400.8-6.600 3-7.400 7.400-.8-4.400-3-6.600-7.400-7.400 4.400-.8 6.600-3 7.400-7.400z" /></g></svg>
+export const Logo = () => <><Marca />Projetos</>

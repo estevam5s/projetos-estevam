@@ -1,0 +1,25 @@
+# projetos (contêiner projetos, /opt/projetos).
+http:
+  middlewares:
+    projetos-ritmo:
+      rateLimit: { average: 40, period: 1s, burst: 150 }
+  routers:
+    https-projetos:
+      rule: "Host(`projetos.77-216-203-35.sslip.io`)"
+      service: projetos
+      entryPoints: [https]
+      priority: 100
+      middlewares: [compressao-estevam@file, projetos-ritmo]
+      tls: { certResolver: letsencrypt }
+    http-projetos:
+      rule: "Host(`projetos.77-216-203-35.sslip.io`)"
+      service: projetos
+      entryPoints: [http]
+      priority: 100
+      middlewares: [redirect-to-https@file]
+  services:
+    projetos:
+      loadBalancer:
+        passHostHeader: true
+        servers:
+          - url: "http://projetos:3000/"
